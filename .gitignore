@@ -1,0 +1,4 @@
+.env
+data_agent/.env
+ds_pipeline/.env
+__pycache__/

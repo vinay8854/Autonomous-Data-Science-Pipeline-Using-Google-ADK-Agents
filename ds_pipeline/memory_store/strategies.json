@@ -1,0 +1,40 @@
+{
+  "b1a94b2d659237de": {
+    "fingerprint": {
+      "n_rows": 918,
+      "n_cols": 12,
+      "n_numeric": 7,
+      "n_categorical": 5,
+      "n_bool": 0,
+      "n_datetime": 0,
+      "global_missing_ratio": 0.0,
+      "cols_with_missing": 0,
+      "numeric_mean_avg": 74.7415,
+      "numeric_std_avg": 23.5398,
+      "numeric_skew_avg": 0.186,
+      "cat_cardinality_avg": 0.0031,
+      "high_cardinality_cols": 0,
+      "task_type": "classification",
+      "n_classes": 2,
+      "target_col": "HeartDisease"
+    },
+    "preprocessing_steps": [
+      "One-Hot Encoded (low-cardinality): ['Sex', 'ChestPainType', 'RestingECG', 'ExerciseAngina', 'ST_Slope']",
+      "Standard-scaled 6 numeric feature(s)"
+    ],
+    "model_name": "RandomForest",
+    "hyperparams": {
+      "n_estimators": 100,
+      "max_depth": 5,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1
+    },
+    "metrics": {
+      "accuracy": 1.0,
+      "f1_weighted": 1.0,
+      "auc_roc": 1.0
+    },
+    "dataset_hint": "Classification task | 918\u00d712",
+    "timestamp": 1777534872.570757
+  }
+}
