@@ -1,0 +1,15 @@
+name: Keep App Alive
+
+on:
+  schedule:
+    - cron: '*/13 * * * *' # Every 15 minutes
+  workflow_dispatch: # Allows you to run this manually from the GitHub Actions tab
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Streamlit App
+        run: |
+          # IMPORTANT: Replace the URL below with your actual Streamlit App URL once deployed!
+          curl -I https://autonomous-data-science-pipeline-using-app-adk-agents-ca3ssr9j.streamlit.app/
